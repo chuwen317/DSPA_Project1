@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Compiled C++ executables
+*.exe
+*.o
+
+# Vivado and Vitis temporary files
+.Xil/
+*.log
+*.jou
+*.wdb
+*.dcp
+
+# HLS generated files (retain component configurations)
+hls_workspace/**
+!hls_workspace/*/
+!hls_workspace/*/hls_config.cfg
+
+# Vivado generated workspace
+vivado_workspace/
+
+# Sensitive files
+*.lic
+.env
